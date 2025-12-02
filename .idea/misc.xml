@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/java51_JWT/pom.xml" />
+        <option value="$PROJECT_DIR$/java54_Kafka/pom.xml" />
+        <option value="$PROJECT_DIR$/Java45_Project/pom.xml" />
+        <option value="$PROJECT_DIR$/Java48_RestAPI/pom.xml" />
+        <option value="$PROJECT_DIR$/java59_JobPortal/job-service/pom.xml" />
+        <option value="$PROJECT_DIR$/java59_JobPortal/user-service/pom.xml" />
+        <option value="$PROJECT_DIR$/java59_JobPortal/gateway-server/pom.xml" />
+        <option value="$PROJECT_DIR$/java59_JobPortal/application-service/pom.xml" />
+        <option value="$PROJECT_DIR$/java52_CacheRedis/pom.xml" />
+        <option value="$PROJECT_DIR$/java50_TodoRestAPI/pom.xml" />
+        <option value="$PROJECT_DIR$/java55_ExtendedTodo/pom.xml" />
+        <option value="$PROJECT_DIR$/java60_JUnit_Mockito/pom.xml" />
+        <option value="$PROJECT_DIR$/java44_spring_data_JPA/pom.xml" />
+        <option value="$PROJECT_DIR$/Java46_spring_ioc_demo/pom.xml" />
+        <option value="$PROJECT_DIR$/Java47_SpringBootSetup/pom.xml" />
+        <option value="$PROJECT_DIR$/java53_AsyncScheduling/pom.xml" />
+        <option value="$PROJECT_DIR$/java43_Jpa_and_Hibernate/tcs/tcs/pom.xml" />
+        <option value="$PROJECT_DIR$/Java49_validation_ExceptionalHandling/pom.xml" />
+        <option value="$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/user-server/pom.xml" />
+        <option value="$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/order-server/pom.xml" />
+        <option value="$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/eureka-server/pom.xml" />
+        <option value="$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/gateway-server/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

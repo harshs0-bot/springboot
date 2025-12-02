@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="java60_JUnit_Mockito" />
+        <module name="Java47_SpringBootSetup" />
+        <module name="tcs" />
+        <module name="user-server" />
+        <module name="Java45_Project" />
+        <module name="user-service" />
+        <module name="order-server" />
+        <module name="eureka-server" />
+        <module name="job-service" />
+        <module name="application-service" />
+        <module name="Java46_spring_ioc_demo" />
+        <module name="gateway-server (1) (com.example)" />
+        <module name="Java49_validation_ExceptionalHandling" />
+        <module name="gateway-server" />
+        <module name="java43_spring_data_JPA" />
+      </profile>
+      <profile name="Annotation profile for java53_AsyncScheduling" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="java50_TodoRestAPI" />
+        <module name="java53_AsyncScheduling" />
+        <module name="java54_Kafka" />
+        <module name="java55_ExtendedTodo" />
+        <module name="java51_JWT" />
+        <module name="Java48_RestAPI" />
+        <module name="java52_CacheRedis" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Java45_Project" options="-parameters" />
+      <module name="Java46_spring_ioc_demo" options="-parameters" />
+      <module name="Java47_SpringBootSetup" options="-parameters" />
+      <module name="Java48_RestAPI" options="-parameters" />
+      <module name="Java49_validation_ExceptionalHandling" options="-parameters" />
+      <module name="application-service" options="-parameters" />
+      <module name="eureka-server" options="-parameters" />
+      <module name="gateway-server" options="-parameters" />
+      <module name="gateway-server (1) (com.example)" options="-parameters" />
+      <module name="java43_spring_data_JPA" options="-parameters" />
+      <module name="java50_TodoRestAPI" options="-parameters" />
+      <module name="java51_JWT" options="-parameters" />
+      <module name="java52_CacheRedis" options="-parameters" />
+      <module name="java53_AsyncScheduling" options="-parameters" />
+      <module name="java54_Kafka" options="-parameters" />
+      <module name="java55_ExtendedTodo" options="-parameters" />
+      <module name="java60_JUnit_Mockito" options="-parameters" />
+      <module name="job-service" options="-parameters" />
+      <module name="order-server" options="-parameters" />
+      <module name="tcs" options="-parameters" />
+      <module name="user-server" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+    </option>
+  </component>
+</project>

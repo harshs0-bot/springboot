@@ -1,0 +1,40 @@
+version: '3.9'
+services:
+eureka-server:
+build: ./eureka-server
+image: eureka-server:latest
+container_name: eureka-server
+ports:
+  - "8761:8761"
+gateway-server:
+build: ./gateway-server
+image: gateway-server:latest
+container_name: gateway-server
+ports:
+  - "9000:9000"
+depends_on:
+  - eureka-server
+user-service:
+build: ./user-service
+image: user-service:latest
+container_name: user-service
+ports:
+  - "8081:8081"
+depends_on:
+  - eureka-server
+job-service:
+build: ./job-service
+image: job-service:latest
+container_name: job-service
+ports:
+  - "8082:8082"
+depends_on:
+  - eureka-server
+application-service:
+build: ./application-service
+image: application-service:latest
+container_name: application-service
+ports:
+  - "8083:8083"
+depends_on:
+  - eureka-server

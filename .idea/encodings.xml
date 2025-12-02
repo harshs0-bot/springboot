@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Java45_Project/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Java46_spring_ioc_demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Java47_SpringBootSetup/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Java48_RestAPI/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Java49_validation_ExceptionalHandling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java43_Jpa_and_Hibernate/tcs/tcs/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java44_spring_data_JPA/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java50_TodoRestAPI/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java51_JWT/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java52_CacheRedis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java53_AsyncScheduling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java54_Kafka/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java55_ExtendedTodo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/eureka-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/gateway-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/order-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java56_57_58_Microservices_ApiGateway_Docker/user-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java60_JUnit_Mockito/src/main/java" charset="UTF-8" />
+  </component>
+</project>

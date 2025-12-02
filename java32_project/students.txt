@@ -1,0 +1,6 @@
+101,Harsh,88
+102,Rohan,92
+103,Aditi,75
+104,Simran,95
+105,Kunal,68
+106,Meena,89
